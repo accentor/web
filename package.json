@@ -24,7 +24,7 @@
     "vue": "^3.5.47",
     "vue-global-events": "^3.0.1",
     "vue-i18n": "^11.5.2",
-    "vue-router": "^5.7.1",
+    "vue-router": "^5.7.6",
     "vuedraggable": "^4.1.0",
     "vuetify": "^4.4.1"
   },
