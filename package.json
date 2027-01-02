@@ -23,7 +23,7 @@
     "roboto-fontface": "^0.10.0",
     "vue": "^3.5.48",
     "vue-global-events": "^3.0.1",
-    "vue-i18n": "^11.5.3",
+    "vue-i18n": "^11.7.3",
     "vue-router": "^5.7.6",
     "vuedraggable": "^4.1.0",
     "vuetify": "^4.4.2"
